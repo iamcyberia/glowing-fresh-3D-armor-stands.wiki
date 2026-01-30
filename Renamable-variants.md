@@ -1,7 +1,7 @@
 <p align="center">
   <img src="https://files.catbox.moe/yqih42.png" width="700"/>
 </p>
--[test](test)
+
 <hr>
 
 <p align="center">
