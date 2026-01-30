@@ -8,9 +8,7 @@
   <img width="500px" src="https://github.com/user-attachments/assets/1662386b-0f96-436b-97d5-7ead8602adee" alt="animated" />
 </p><br/>
 
-<p align="center">
-<img width="500" src="https://github.com/user-attachments/assets/44780c6c-4cec-4bee-8267-967f358a8f2e" />
-</p>
+<h1 align="center">Mob Stands</h1>
 
 <table align="center" style="width:100%">
   <tr>
@@ -87,9 +85,7 @@
   </tr>
 </table>
 
-<p align="center">
-<img width="500" src="https://github.com/user-attachments/assets/ae4dd080-32c2-47fd-9f61-40243e0078b6" />
-</p>
+<h1 align="center">Player Stands</h1>
 
 <table>
   <tr>
@@ -164,7 +160,5 @@
 </table>
 
 </center>
-
-# MOB STANDS
 
 
