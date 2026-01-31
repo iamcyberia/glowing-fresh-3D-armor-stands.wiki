@@ -155,7 +155,7 @@
     <td><img width="125" height="125" alt="Wide Noor" src="https://github.com/user-attachments/assets/5d3ce4ad-f777-433c-8b5f-fe37ab564bc8" /></td>
     <td>"Wide Noor", "wide noor", "Wide noor", "wide Noor"</td>
     <td><img width="125" height="125" alt="Slim Noor" src="https://github.com/user-attachments/assets/7c0df7a0-0371-4010-b9bc-b7bd7b6bbb01" /></td>
-    <td>"Slim Noor", "slik noor", "Slim noor", "slim Noor"</td>
+    <td>"Slim Noor", "slim noor", "Slim noor", "slim Noor"</td>
   </tr>
 </table>
 
